@@ -1,4 +1,4 @@
-# Detección de Intrusiones en Redes del Internet Industrial de las Cosas (IIoT) mediante Técnicas de Aprendizaje Automático
+# Diseño y Despliegue de un Sistema de Detección de Intrusiones en Red Basado en Modelos de Aprendizaje Automático
 
 **Trabajo Fin de Grado — Grado en Ingeniería Informática (Tecnología Específica de Tecnologías de la Información)**  
 **Escuela Superior de Ingeniería Informática de Albacete (ESIIAB) — Universidad de Castilla-La Mancha (UCLM)**
