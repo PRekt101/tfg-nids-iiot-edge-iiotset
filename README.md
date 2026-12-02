@@ -5,6 +5,7 @@
 
 * **Autor:** Pablo Oliva Fernández
 * **Tutor:** José Roldán Gómez
+**Co-Tutor:** Luis Miguel García Sáez
 * **Convocatoria:** Noviembre, 2026
 
 ---
