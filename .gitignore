@@ -1,0 +1,15 @@
+﻿# Archivos pesados y datasets
+Edge-IIoTset dataset/
+data/*.csv
+!data/.gitkeep
+Readme.txt
+
+# Entorno virtual y temporales
+venv/
+.venv/
+catboost_info/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
